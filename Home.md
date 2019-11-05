@@ -11,7 +11,7 @@ Functionality:
 ***
 
 Commands
-* $comrade voteKick <member>
+* $comrade voteKick @mention
 
 Votes to kick mentioned member
 * hello comrade
