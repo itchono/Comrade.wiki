@@ -17,3 +17,25 @@ Votes to kick mentioned member
 * hello comrade
 
 says henlo
+
+
+***
+
+Moderator Commands
+* $comrade lethal (number)
+
+Sets lethality level.
+0 = passive; no aggressive actions are possible. (Kicks, message filtering)
+1 = Human-actuated; actions require human intervention (Vote Kick)
+2 = Full-auto; some actions will go automatically (Message filtering
+
+* $comrade op @mention
+ops a person
+* $comrade deop @mention
+deops a person
+
+
+* $comrade addThreat @mention
+adds a user to the active threats list, where they will be filtered.
+
+* $comrade
