@@ -8,6 +8,10 @@ Functionality:
 * Voting system brings power to server members as means of distributing power and allowing self moderation
 
 
+***
+
 Commands
 * $comrade voteKick <member>
+Votes to kick mentioned member
 * hello comrade
+says henlo
