@@ -12,6 +12,8 @@ Functionality:
 
 Commands
 * $comrade voteKick <member>
+
 Votes to kick mentioned member
 * hello comrade
+
 says henlo
