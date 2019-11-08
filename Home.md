@@ -16,6 +16,7 @@ Functionality:
 ***
 
 Reference for Modules
+
 **[J] - Jericho Module**
 Fun features for bot
 
