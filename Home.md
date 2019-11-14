@@ -4,7 +4,7 @@ This is a bot being used by me in my personal server to improve user experience.
 
 ***
 
-![Comrade Logo](https://cdn.discordapp.com/emojis/419256328465285131.png?)
+![Comrade Logo](https://github.com/itchono/Comrade/blob/master/Media/Logo%20Dev%201.png)
 
 Functionality:
 * Dynamic Message Filtering Capabilities including edit detection and fuzzy logic, allowing far more messages to be caught than many existing solutions
