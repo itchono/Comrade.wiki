@@ -58,6 +58,10 @@ says Hello
 
 Reports critical information from bot's operational parameters {Threats, OPS, Kicklist, Kick Requirement, Lethality}
 
+* **[J]** $comrade 🍅 <attach file>
+
+Elects a candidate file or image to be posted in meme vault. One more person must confirm by executing $comrade 🍅 followed by a special ID.
+
 ***
 
 OP Commands
