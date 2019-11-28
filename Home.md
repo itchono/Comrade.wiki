@@ -116,9 +116,16 @@ Completely regenerates the kickList and kickVotes dictionaries. Often used if me
 
 Loads variables from the list
 
-Lethality Levels and Powers:
+***
+
+_Lethality Levels and Powers:_
+
 1 - Ability to VoteKick enabled
+
 1.1 - Ability for threats to add to meme vault are disabled
+
 2 - Threats have messages filtered (non severe), can no longer VoteKick
+
 2.1 - Threats have messages strictly filtered using dynamic system
+
 3 - All users have messages filtered. Purge available.
