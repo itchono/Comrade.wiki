@@ -45,7 +45,7 @@ voteKick checks whether the person who voted to kick the target already exists w
 
 Command can also be executed by $comrade vibeCheck @mention
 
-* **[S1]** $comrade unKick @mention
+* **[S]** $comrade unKick @mention
 
 Repeals the vote for a person. Only works if you have already voted for that person.
 
@@ -115,3 +115,10 @@ Completely regenerates the kickList and kickVotes dictionaries. Often used if me
 * **[N]** $comrade reloadVars
 
 Loads variables from the list
+
+Lethality Levels and Powers:
+1 - Ability to VoteKick enabled
+1.1 - Ability for threats to add to meme vault are disabled
+2 - Threats have messages filtered (non severe), can no longer VoteKick
+2.1 - Threats have messages strictly filtered using dynamic system
+3 - All users have messages filtered. Purge available.
