@@ -116,6 +116,19 @@ Completely regenerates the kickList and kickVotes dictionaries. Often used if me
 
 Loads variables from the list
 
+* $comrade quarantine <mention>
+Quarantines member
+
+* $comrade updateDaily
+
+Updates daily
+
+* $comrade shutdown
+
+* $comrade clear
+
+clears msgs from past 24 hrs
+
 ***
 
 _Lethality Levels and Powers:_
