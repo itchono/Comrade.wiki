@@ -8,6 +8,13 @@ This is a bot being used by me in my personal server to improve user experience.
 
 ![Comrade Logo](https://github.com/itchono/Comrade/blob/master/Media/Comrade%20New%20Logo%20Dec%202019.png)
 
+***
+
+Dec 24, 2019 - Osprey Release
+Comrade's Latest iteration introduces a lot of rewrites to make the bot both more functional and more editable in the future.
+
+***
+
 Functionality:
 * Dynamic Message Filtering Capabilities including edit detection and fuzzy logic, allowing far more messages to be caught than many existing solutions
 * Controllable threats list to determine which members must be treated with special caution
@@ -33,7 +40,3 @@ This bot is coded on the latest version of discord.py, and uses flash to create 
 
 [Text Filtering Module](https://github.com/itchono/Comrade/wiki/Text-Filtering-(Sentinel))
 
-
-***
-
-Latest Version (V2 Osprey) introduces a lot of rewrites to make the bot both more functional and more editable in the future.
