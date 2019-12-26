@@ -23,7 +23,7 @@ This bot is coded on the latest version of discord.py, and uses flash to create 
 
 **Key Components:**
 
-Commands Listing
+[Commands Listing](https://github.com/itchono/Comrade/wiki/Commands)
 
 Daily Modules
 
