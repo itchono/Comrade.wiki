@@ -121,7 +121,7 @@ Please ensure the @mention target is in the threats list.
 
 > Adds blacklisted word/phrase to global list if no mention, otherwise the user's local set of banned words.
 
-* removeBanWord
+* removeBanWord (word) [@mention]
 
 > Removes blacklisted word/phrase from global list if no mention, otherwise the user's local set of banned words.
 
