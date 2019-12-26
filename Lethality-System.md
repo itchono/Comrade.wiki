@@ -31,3 +31,9 @@ Functions in two principle regimes.
 3: Messages filtered strictly
 
 4: Loss of ability to ping
+
+
+***
+
+**Threats List**
+Each individual user can be added to a _Threats_ list, in which their local lethality level can be adjusted. This enabled very granular control of how severe you want moderation to be on the server.
