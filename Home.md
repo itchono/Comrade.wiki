@@ -25,7 +25,7 @@ This bot is coded on the latest version of discord.py, and uses flash to create 
 
 [Commands Listing](https://github.com/itchono/Comrade/wiki/Commands)
 
-Daily Modules
+[Daily Modules](https://github.com/itchono/Comrade/wiki/Daily-Announcement-and-Daily-Role)
 
 [Moderation and Lethality System](https://github.com/itchono/Comrade/wiki/Lethality-System)
 
