@@ -10,7 +10,8 @@ This is a bot being used by me in my personal server to improve user experience.
 
 ***
 
-Dec 24, 2019 - Osprey Release
+**Dec 24, 2019 - Osprey Release**
+
 Comrade's Latest iteration introduces a lot of rewrites to make the bot both more functional and more editable in the future.
 
 ***
