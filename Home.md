@@ -33,3 +33,7 @@ This bot is coded on the latest version of discord.py, and uses flash to create 
 
 [Text Filtering Module](https://github.com/itchono/Comrade/wiki/Text-Filtering-(Sentinel))
 
+
+***
+
+Latest Version (V2 Osprey) introduces a lot of rewrites to make the bot both more functional and more editable in the future.
