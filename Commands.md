@@ -29,7 +29,7 @@ Returns bot version.
 
 Vaulting Commands:
 
-* 🍅 (<file or link>)
+* 🍅 (file or link)
 
 Elects a candidate to be put into the vault channel. Returns an id, which is used to execute the next part of the command.
 People on the threats list with a Lethality greater than zero cannot use this command.
