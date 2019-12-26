@@ -6,7 +6,7 @@ This is a bot being used by me in my personal server to improve user experience.
 
 ***
 
-![Comrade Logo](https://github.com/itchono/Comrade/blob/master/Media/Logo%20Dev%201.png)
+![Comrade Logo](https://github.com/itchono/Comrade/blob/master/Media/Comrade%20New%20Logo%20Dec%202019.png)
 
 Functionality:
 * Dynamic Message Filtering Capabilities including edit detection and fuzzy logic, allowing far more messages to be caught than many existing solutions
