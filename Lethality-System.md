@@ -2,7 +2,9 @@ Comrade uses a dynamic system to determine how strict it should be in executing 
 
 Functions in two principle regimes.
 
-Global: Enables and disables features at various levels
+***
+
+**Global**: Enables and disables features at various levels
 
 0: None
 
@@ -14,7 +16,11 @@ Global: Enables and disables features at various levels
 
 4: Purge enabled
 
-Per user: Subjects users in THREATS list to stricter conditions; subject to limitation by global lethality
+
+***
+
+
+**Per user**: Subjects users in THREATS list to stricter conditions; subject to limitation by global lethality
 
 0: No restrictions
 
