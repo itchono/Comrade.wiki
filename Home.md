@@ -29,5 +29,3 @@ Daily Modules
 
 [Moderation and Lethality System](https://github.com/itchono/Comrade/wiki/Lethality-System)
 
-Custom List System
-
