@@ -27,7 +27,7 @@ Commands Listing
 
 Daily Modules
 
-Moderation System
+[Moderation and Lethality System](https://github.com/itchono/Comrade/wiki/Lethality-System)
 
 Custom List System
 
