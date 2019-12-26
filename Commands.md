@@ -15,11 +15,11 @@ commandName (Mandatory Parameters) [Optional Parameters]
 
 Returns info about the bot from the configuration file. using "status full" gives much more in depth information.
 
-* emojiToText (<some string>)
+* emojiToText (some string)
 
 Turns letters in input string into emoji output.
 
-* textToEmoji (<some string>)
+* textToEmoji (some string)
 
 Turns letter emojis to plaintext.
 
