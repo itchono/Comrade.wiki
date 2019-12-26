@@ -2,6 +2,8 @@ Welcome to the Comrade wiki!
 
 This is a bot being used by me in my personal server to improve user experience.
 
+[LIST OF COMMANDS HERE](https://github.com/itchono/Comrade/wiki/Commands)
+
 ***
 
 ![Comrade Logo](https://github.com/itchono/Comrade/blob/master/Media/Logo%20Dev%201.png)
