@@ -82,7 +82,7 @@ People on the threats list with a Lethality greater than zero cannot vote.
 
 **Operator-Tier Commands**
 
-> Used for moderation.
+Used for moderation.
 
 * lethal (number) [@mention]
 
@@ -160,6 +160,8 @@ Please ensure the @mention target is in the threats list.
 ***
 
 **Special Generalized Commands**
+
+These do not require a prefix to trigger.
 
 * hello Comrade
 
