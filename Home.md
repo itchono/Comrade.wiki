@@ -29,3 +29,5 @@ This bot is coded on the latest version of discord.py, and uses flash to create 
 
 [Moderation and Lethality System](https://github.com/itchono/Comrade/wiki/Lethality-System)
 
+[Text Filtering Module](https://github.com/itchono/Comrade/wiki/Text-Filtering-(Sentinel))
+
