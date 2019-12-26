@@ -1,6 +1,8 @@
-Comrade uses a dynamic system to determine how strict it should be in executing moderation powers.
+Comrade uses a dynamic system to determine how strict it should be in executing moderation powers, called Lethality.
 
-Functions in two principle regimes.
+This enabled or disables certain manual and autonomous features of Comrade's moderation system.
+
+Lethality functions in two principle regimes.
 
 ***
 
